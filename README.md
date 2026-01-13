@@ -36,13 +36,13 @@ Projeto desenvolvido durante o **Minicurso de Dashboards em Excel** da **Hashtag
 ### Base de dados para realização do dashboard
 
 <p align="center">
-  <img src="images/baseDeDados_dashboard-excel.png" alt="Base de Dados" width="800"/>
+  <img src="imagens/baseDeDados_dashboard-excel.png" alt="Base de Dados" width="800"/>
 </p>
 
 ### Prévia do Dashboard
 
 <p align="center">
-  <img src="images/dashboard-excel-vendas.png" alt="Prévia do Dashboard" width="800"/>
+  <img src="imagens/dashboard-excel-vendas.png" alt="Prévia do Dashboard" width="800"/>
 </p>
 
 
